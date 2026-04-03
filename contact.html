@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TRAVEL GUIDE PK – Explore Pakistan</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="images/airplane.png" type="image/x-icon">
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">TRAVEL<span>GUIDE</span> PK</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="deals.html">Deals</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+<!-- ══════════ CONTACT ══════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <p class="text-uppercase fw-bold" style="color:var(--gold);font-size:.82rem;letter-spacing:2px;">GET IN TOUCH</p>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-sub mt-2">Have questions about a destination or package? We're just a message away.</p>
+    </div>
+    <div class="row g-4 align-items-stretch fade-up">
+      <div class="col-lg-4">
+        <div class="contact-info-card">
+          <h4>Travel Guide PK</h4>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Address</div>
+              <div class="val">Suite 12, Travel Plaza, Saddar, Karachi, Pakistan</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Phone</div>
+              <div class="val">+92-321-1234567</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Email</div>
+              <div class="val">info@travelguidepk.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
+            <div class="contact-item-text">
+              <div class="lbl">Working Hours</div>
+              <div class="val">Mon – Sat: 9:00 AM – 7:00 PM</div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" class="social-link" title="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/" class="social-link" title="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://web.whatsapp.com/" class="social-link" title="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.youtube.com/" class="social-link" title="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="contact-form-wrap">
+          <h4>Send Us a Message</h4>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name *</label>
+                <input type="text" id="cName" class="form-control" placeholder="Your full name" required minlength="3"/>
+                <div class="invalid-feedback">Please enter your full name (min 3 characters).</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address *</label>
+                <input type="email" id="cEmail" class="form-control" placeholder="Your email" required/>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone Number *</label>
+                <input type="tel" id="cPhone" class="form-control" placeholder="e.g. 0321-1234567" required pattern="^[0-9\-\+\s]{10,15}$"/>
+                <div class="invalid-feedback">Please enter a valid phone number (10–15 digits).</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Interested In</label>
+                <select id="cInterest" class="form-select">
+                  <option value="">-- Select Interest --</option>
+                  <option>Destination Information</option>
+                  <option>Travel Package Inquiry</option>
+                  <option>Custom Tour Request</option>
+                  <option>Group Booking</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message *</label>
+                <textarea id="cMsg" class="form-control" rows="5" placeholder="Describe your travel needs, questions, or requirements..." required minlength="20"></textarea>
+                <div class="invalid-feedback">Please enter a message (min 20 characters).</div>
+              </div>
+              <div class="col-12 d-flex justify-content-end">
+                <button type="submit" class="btn-emerald btn px-5">Send Message <i class="bi bi-send-fill ms-2"></i></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">TRAVEL<span>GUIDE</span> PK</div>
+        <p class="footer-desc">Your trusted companion for exploring the extraordinary beauty, culture, and adventures that Pakistan has to offer.</p>
+        <div class="social-links mt-3">
+          <a href="https://www.facebook.com/" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="https://web.whatsapp.com/" class="social-link"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.youtube.com/" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Explore</div>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="feedback.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Destinations</div>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Hunza Valley</a></li>
+          <li><a href="destinations.html">Skardu</a></li>
+          <li><a href="destinations.html">Swat Valley</a></li>
+          <li><a href="destinations.html">Naran Kaghan</a></li>
+          <li><a href="destinations.html">Lahore</a></li>
+          <li><a href="destinations.html">Gwadar</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Newsletter</div>
+        <p style="font-size:.88rem;color:rgba(255,255,255,.55);margin-bottom:1rem;">Subscribe for travel tips, deals, and destination inspiration.</p>
+        <div class="input-group">
+          <input type="email" id="nlEmail" class="form-control" placeholder="Enter your email" style="border-radius:10px 0 0 10px;border:1.5px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#fff;"/>
+          <button class="btn btn-warning text-dark fw-bold" id="nlBtn" style="border-radius:0 10px 10px 0;">Subscribe</button>
+        </div>
+        <div id="nlMsg" class="mt-2" style="font-size:.82rem;display:none;"></div>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="footer-copy mb-0">© 2025 TRAVEL GUIDE PK. All rights reserved. Made with <span style="color:var(--gold);">♥</span> for Pakistan.</p>
+      <p class="footer-copy mb-0">Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backTop" title="Back to Top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Toast -->
+<div class="toast-wrap">
+  <div id="myToast" class="toast align-items-center border-0" role="alert" style="min-width:280px;">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMsg"></div>
+      <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

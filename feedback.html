@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TRAVEL GUIDE PK – Explore Pakistan</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="images/airplane.png" type="image/x-icon">
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">TRAVEL<span>GUIDE</span> PK</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="deals.html">Deals</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="feedback.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+
+
+<!-- ══════════ FEEDBACK ══════════ -->
+<section id="feedback">
+  <div class="container">
+    <div class="text-center mb-5 fade-up">
+      <p class="text-uppercase fw-bold" style="color:var(--gold);font-size:.82rem;letter-spacing:2px;">TESTIMONIALS</p>
+      <h2 class="section-title">What Travelers Say</h2>
+      <p class="section-sub mt-2">Real experiences from real travelers across Pakistan.</p>
+    </div>
+
+    <!-- Existing Reviews -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Absolutely phenomenal experience! The Hunza package was perfectly organized. Every hotel, meal, and tour was top-notch. Strongly recommend TRAVEL GUIDE PK!"</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <div class="review-name">Ahmed Raza</div>
+              <div class="review-loc"><i class="bi bi-geo-alt-fill text-success me-1"></i>Karachi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"We went on the Northern Premium package for our honeymoon. Everything was flawless — the views, the service, the food. We'll be back for sure!"</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <div class="review-name">Sana & Usman</div>
+              <div class="review-loc"><i class="bi bi-geo-alt-fill text-success me-1"></i>Lahore</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 fade-up">
+        <div class="review-card">
+          <div class="review-stars">★★★★☆</div>
+          <p class="review-text">"Great service and helpful guides. Swat Valley tour was a dream. Minor hiccup with scheduling but team resolved it immediately. Very professional!"</p>
+          <div class="review-author">
+            <div class="review-avatar">F</div>
+            <div>
+              <div class="review-name">Fatima Khan</div>
+              <div class="review-loc"><i class="bi bi-geo-alt-fill text-success me-1"></i>Islamabad</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feedback Submission Form -->
+    <div class="row justify-content-center fade-up">
+      <div class="col-lg-8">
+        <div class="feedback-form-card">
+          <h4 class="section-title mb-1" style="font-size:1.8rem;">Share Your Experience</h4>
+          <p class="text-muted mb-4" style="font-size:.9rem;">We'd love to hear about your journey with us!</p>
+          <form id="feedbackForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Your Full Name *</label>
+                <input type="text" id="fbName" class="form-control" placeholder="e.g. Ali Hassan" required minlength="3"/>
+                <div class="invalid-feedback">Please enter your full name (min 3 characters).</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address *</label>
+                <input type="email" id="fbEmail" class="form-control" placeholder="e.g. ali@email.com" required/>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">City *</label>
+                <input type="text" id="fbCity" class="form-control" placeholder="Your city" required/>
+                <div class="invalid-feedback">Please enter your city.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Destination Visited *</label>
+                <select id="fbDest" class="form-select" required>
+                  <option value="">-- Select Destination --</option>
+                  <option>Hunza Valley</option>
+                  <option>Skardu</option>
+                  <option>Swat Valley</option>
+                  <option>Naran Kaghan</option>
+                  <option>Lahore</option>
+                  <option>Gwadar</option>
+                  <option>Other</option>
+                </select>
+                <div class="invalid-feedback">Please select a destination.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Your Rating *</label>
+                <div class="star-rating" id="starRating">
+                  <input type="radio" id="s5" name="rating" value="5"/><label for="s5" title="5 stars">★</label>
+                  <input type="radio" id="s4" name="rating" value="4"/><label for="s4" title="4 stars">★</label>
+                  <input type="radio" id="s3" name="rating" value="3"/><label for="s3" title="3 stars">★</label>
+                  <input type="radio" id="s2" name="rating" value="2"/><label for="s2" title="2 stars">★</label>
+                  <input type="radio" id="s1" name="rating" value="1"/><label for="s1" title="1 star">★</label>
+                </div>
+                <div id="ratingError" class="text-danger mt-1" style="font-size:.8rem;display:none;">Please select a rating.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Your Feedback *</label>
+                <textarea id="fbMsg" class="form-control" rows="4" placeholder="Tell us about your experience..." required minlength="20"></textarea>
+                <div class="invalid-feedback">Please write at least 20 characters.</div>
+              </div>
+              <div class="col-12 text-end">
+                <button type="submit" class="btn-emerald btn px-5">Submit Feedback <i class="bi bi-send-fill ms-2"></i></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">TRAVEL<span>GUIDE</span> PK</div>
+        <p class="footer-desc">Your trusted companion for exploring the extraordinary beauty, culture, and adventures that Pakistan has to offer.</p>
+        <div class="social-links mt-3">
+          <a href="https://www.facebook.com/" class="social-link"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/" class="social-link"><i class="bi bi-instagram"></i></a>
+          <a href="https://web.whatsapp.com/" class="social-link"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.youtube.com/" class="social-link"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Explore</div>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="deals.html">Deals</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="feedback.html">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Destinations</div>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Hunza Valley</a></li>
+          <li><a href="destinations.html">Skardu</a></li>
+          <li><a href="destinations.html">Swat Valley</a></li>
+          <li><a href="destinations.html">Naran Kaghan</a></li>
+          <li><a href="destinations.html">Lahore</a></li>
+          <li><a href="destinations.html">Gwadar</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Newsletter</div>
+        <p style="font-size:.88rem;color:rgba(255,255,255,.55);margin-bottom:1rem;">Subscribe for travel tips, deals, and destination inspiration.</p>
+        <div class="input-group">
+          <input type="email" id="nlEmail" class="form-control" placeholder="Enter your email" style="border-radius:10px 0 0 10px;border:1.5px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#fff;"/>
+          <button class="btn btn-warning text-dark fw-bold" id="nlBtn" style="border-radius:0 10px 10px 0;">Subscribe</button>
+        </div>
+        <div id="nlMsg" class="mt-2" style="font-size:.82rem;display:none;"></div>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <p class="footer-copy mb-0">© 2025 TRAVEL GUIDE PK. All rights reserved. Made with <span style="color:var(--gold);">♥</span> for Pakistan.</p>
+      <p class="footer-copy mb-0">Privacy Policy &nbsp;|&nbsp; Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backTop" title="Back to Top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Toast -->
+<div class="toast-wrap">
+  <div id="myToast" class="toast align-items-center border-0" role="alert" style="min-width:280px;">
+    <div class="d-flex">
+      <div class="toast-body" id="toastMsg"></div>
+      <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
